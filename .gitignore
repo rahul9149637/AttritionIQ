@@ -1,0 +1,50 @@
+# Python & Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Local Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Datasets (do not commit raw datasets containing personal information)
+backend/data/*.csv
+backend/data/*.xlsx
+!backend/data/.gitkeep
+
+# Large ML artifacts (optional: keep .gitkeep)
+backend/ml/artifacts/*.keras
+backend/ml/artifacts/*.h5
+backend/ml/artifacts/*.joblib
+backend/ml/artifacts/*.pkl
+!backend/ml/artifacts/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

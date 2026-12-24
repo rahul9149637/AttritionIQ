@@ -1,0 +1,141 @@
+{
+  "model_version": "1.0.0",
+  "method": "Permutation Importance (ROC-AUC on Validation Set)",
+  "global_importance": [
+    {
+      "feature": "OverTime",
+      "importance_mean": 0.08856,
+      "importance_std": 0.03048
+    },
+    {
+      "feature": "StockOptionLevel",
+      "importance_mean": 0.04584,
+      "importance_std": 0.00168
+    },
+    {
+      "feature": "YearsSinceLastPromotion",
+      "importance_mean": 0.03015,
+      "importance_std": 0.00353
+    },
+    {
+      "feature": "JobSatisfaction",
+      "importance_mean": 0.02443,
+      "importance_std": 0.01375
+    },
+    {
+      "feature": "NumCompaniesWorked",
+      "importance_mean": 0.01816,
+      "importance_std": 0.01612
+    },
+    {
+      "feature": "BusinessTravel",
+      "importance_mean": 0.01544,
+      "importance_std": 0.01107
+    },
+    {
+      "feature": "TrainingTimesLastYear",
+      "importance_mean": 0.01328,
+      "importance_std": 0.00351
+    },
+    {
+      "feature": "EnvironmentSatisfaction",
+      "importance_mean": 0.01143,
+      "importance_std": 0.01454
+    },
+    {
+      "feature": "RelationshipSatisfaction",
+      "importance_mean": 0.00556,
+      "importance_std": 0.01245
+    },
+    {
+      "feature": "TotalWorkingYears",
+      "importance_mean": 0.00534,
+      "importance_std": 0.00428
+    },
+    {
+      "feature": "YearsWithCurrManager",
+      "importance_mean": 0.00293,
+      "importance_std": 0.00283
+    },
+    {
+      "feature": "WorkLifeBalance",
+      "importance_mean": 0.00216,
+      "importance_std": 0.00676
+    },
+    {
+      "feature": "MonthlyIncome",
+      "importance_mean": 0.00213,
+      "importance_std": 0.00708
+    },
+    {
+      "feature": "YearsInCurrentRole",
+      "importance_mean": 0.00198,
+      "importance_std": 0.009
+    },
+    {
+      "feature": "JobLevel",
+      "importance_mean": 0.00173,
+      "importance_std": 0.00341
+    },
+    {
+      "feature": "MonthlyRate",
+      "importance_mean": 0.00127,
+      "importance_std": 0.00355
+    },
+    {
+      "feature": "YearsAtCompany",
+      "importance_mean": 0.00111,
+      "importance_std": 0.0034
+    },
+    {
+      "feature": "DistanceFromHome",
+      "importance_mean": 0.00096,
+      "importance_std": 0.006
+    },
+    {
+      "feature": "EducationField",
+      "importance_mean": 0.00065,
+      "importance_std": 0.00166
+    },
+    {
+      "feature": "Education",
+      "importance_mean": -0.00059,
+      "importance_std": 0.00347
+    },
+    {
+      "feature": "PerformanceRating",
+      "importance_mean": -0.00077,
+      "importance_std": 0.00191
+    },
+    {
+      "feature": "HourlyRate",
+      "importance_mean": -0.00145,
+      "importance_std": 0.00449
+    },
+    {
+      "feature": "JobInvolvement",
+      "importance_mean": -0.00158,
+      "importance_std": 0.00424
+    },
+    {
+      "feature": "PercentSalaryHike",
+      "importance_mean": -0.00349,
+      "importance_std": 0.00424
+    },
+    {
+      "feature": "Department",
+      "importance_mean": -0.00791,
+      "importance_std": 0.00711
+    },
+    {
+      "feature": "DailyRate",
+      "importance_mean": -0.01106,
+      "importance_std": 0.00369
+    },
+    {
+      "feature": "JobRole",
+      "importance_mean": -0.01402,
+      "importance_std": 0.01285
+    }
+  ]
+}
