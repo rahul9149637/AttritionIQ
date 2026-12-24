@@ -22,16 +22,16 @@ htmlcov/
 *.sqlite
 *.sqlite3
 
-# Datasets (do not commit raw datasets containing personal information)
-backend/data/*.csv
+# Datasets (uncomment below to ignore raw datasets in production)
+# backend/data/*.csv
 backend/data/*.xlsx
 !backend/data/.gitkeep
 
-# Large ML artifacts (optional: keep .gitkeep)
-backend/ml/artifacts/*.keras
-backend/ml/artifacts/*.h5
-backend/ml/artifacts/*.joblib
-backend/ml/artifacts/*.pkl
+# Large ML artifacts (included for Render deployment)
+# backend/ml/artifacts/*.keras
+# backend/ml/artifacts/*.h5
+# backend/ml/artifacts/*.joblib
+# backend/ml/artifacts/*.pkl
 !backend/ml/artifacts/.gitkeep
 
 # Frontend
